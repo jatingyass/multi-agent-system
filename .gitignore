@@ -1,0 +1,66 @@
+# ── Secrets (NEVER commit) ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+MANIFEST
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Database & runtime files ──────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+agent_system.db
+multi_agent.db
+.redis_dump.rdb
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Testing & coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+tmp/
+*.temp
+.docker/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# ── Claude Code ───────────────────────────────────────────────────────────────
+.claude/
+
+# ── Private docs ─────────────────────────────────────────────────────────────
+docs/INTERVIEW_QA.md
